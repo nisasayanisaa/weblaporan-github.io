@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>Toko Bouquet — Home</title>
+  <!-- Bootstrap 4 CDN -->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <style>
+    /* Simple styling */
+    body { padding-top: 70px; }
+    .hero { background: linear-gradient(90deg, #ee9bb7, #fff); padding: 60px 0; }
+    .product-img { height: 180px; object-fit: cover; }
+    .badge-price { font-size: 1rem; }
+
+    /* Background lembut */
+body {
+  background: linear-gradient(to bottom, #e4a1ac, #dbb0c3, #ffffff);
+  font-family: 'Poppins', sans-serif;
+}
+
+   /* Card lebih estetik */
+.card {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(212, 129, 129, 0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(247, 151, 151, 0.12);
+}
+
+.card-title {
+  font-weight: 600;
+}
+
+/* Tombol detail */
+.btn-outline-primary {
+  border-radius: 20px;
+}
+
+/* Gambar produk */
+.product-img {
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Section heading */
+h2 {
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-md navbar-light bg-light fixed-top" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand" href="#">Toko Bouquet</a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarsExampleDefault" aria-controls="navbarsExampleDefault" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarsExampleDefault">
+        <ul class="navbar-nav ml-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">Tentang</a></li>
+          <li class="nav-item"><a class="nav-link" href="#products">Produk</a></li>
+          <li class="nav-item"><a class="nav-link" href="#seller">Penjual</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Kontak</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero / Sekilas tentang website -->
+  <header class="hero" id="home">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-7">
+          <h1 class="display-4">Selamat datang di Toko Bouquet</h1>
+          <p class="lead">Kado cantik untuk setiap momen — buket bunga segar, rapi, dan dikemas khusus untuk penerima Anda.</p>
+          <p>Pesan online dengan mudah, pilih variasi buket, dan kami kirimkan ke alamat tujuan dengan layanan yang ramah.</p>
+          <a href="#products" class="btn btn-primary" role="button">Lihat Produk</a>
+        </div>
+        <div class="col-md-5 text-center">
+          <img src="https://i.pinimg.com/736x/ef/ca/09/efca090b48ef7d8ee87994fbde7e7707.jpg" alt="Buket contoh" class="img-fluid rounded" />
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sekilas tentang toko kalian -->
+  <section class="py-5" id="about">
+    <div class="container">
+      <h2>Sekilas tentang toko</h2>
+      <p>Toko Bouquet adalah usaha kecil yang fokus pada pembuatan buket bunga segar untuk ulang tahun, anniversary, wisuda, dan acara istimewa lainnya. Kami menggunakan bahan berkualitas dan kemasan yang estetis.</p>
+      <ul>
+        <li>Pengiriman lokal</li>
+        <li>Pemesanan custom</li>
+        <li>Jaminan kesegaran bunga</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Menu Tentang Penjual -->
+   <!-- Tentang Penjual -->
+<section class="py-5" id="seller" style="background: #eea5bb;">
+  <div class="container">
+    <h2 class="mb-4 text-center">Tentang Penjual</h2>
+
+    <div class="row align-items-center">
+      <div class="col-md-4 text-center mb-4">
+        <img 
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBCuPTzhFHgz_1LR4Lw2AyIunEUiMutWenLg&s.jpg" 
+          alt="Foto Penjual" 
+          class="img-fluid rounded-circle shadow"
+          style="width: 220px; height: 220px; object-fit: cover;">
+      </div>
+
+      <div class="col-md-8">
+        <h4 class="font-weight-bold">Khoirun Nisaa — Florist & Owner</h4>
+
+        <p>
+          Saya adalah florist lokal yang berfokus pada pembuatan berbagai jenis buket seperti
+          <strong>buket bunga fresh, buket cokelat, buket uang, hingga buket boneka</strong>.
+        </p>
+
+        <p>
+          Kami melayani pemesanan untuk <strong>wisuda, ulang tahun, anniversary,</strong> dan berbagai momen spesial.
+        </p>
+
+        <p>
+          Anda dapat melakukan pemesanan custom sesuai warna, tema, dan budget.
+        </p>
+
+        <hr>
+
+        <p><strong>Nomor WA:</strong> 0857-3317-8054</p>
+        <p><strong>Email:</strong> almairabouquet@gmail.com</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Daftar Produk yang dijual -->
+  <section class="bg-light py-5" id="products" aria-labelledby="productsHeading">
+    <div class="container">
+      <h2 id="productsHeading">Daftar Produk</h2>
+      <p>Pilih buket favoritmu. Klik "Lihat Detail" untuk informasi lengkap dan link pembelian.</p>
+
+      <div class="row" id="productList">
+        <!-- Product 1 -->
+        <div class="col-md-4 mb-4">
+          <div class="card h-100" role="article">
+            <img src="https://i.pinimg.com/1200x/a9/c5/47/a9c5479470b75847aa68aa49b6c39267.jpg" class="card-img-top product-img" alt="Buket Wisuda Premium">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Buket Wisuda Premium</h5>
+              <p class="card-text text-truncate">Buket bunga + boneka wisuda, cocok untuk hadiah kelulusan.</p>
+              <div class="mt-auto">
+                <span class="badge badge-pill badge-success badge-price">Rp 150.000</span>
+                <button class="btn btn-outline-primary btn-sm float-right" data-toggle="modal" data-target="#productModal" data-title="Buket Wisuda Premium" data-image="img/buket-wisuda.jpg" data-desc="Buket wisuda lengkap dengan boneka dan bunga kombinasi, kemasan rapi dan elegan." data-price="Rp 150.000" data-link="https://wa.me/6281234567890?text=Halo%2C+saya+mau+pemesanan+Buket+Wisuda+Premium">Lihat Detail</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="col-md-4 mb-4">
+          <div class="card h-100">
+            <img src="https://i.pinimg.com/1200x/84/eb/9e/84eb9ebdd95a793d55323adb20da7e3a.jpg" class="card-img-top product-img" alt="Buket Uang 50k Kombinasi">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Buket Uang 50k Kombinasi</h5>
+              <p class="card-text text-truncate">Buket uang dengan dekorasi bunga estetik.</p>
+              <div class="mt-auto">
+                <span class="badge badge-pill badge-success badge-price">Rp 200.000</span>
+                <button class="btn btn-outline-primary btn-sm float-right" data-toggle="modal" data-target="#productModal" data-title="Buket Uang 50k Kombinasi" data-image="img/buket-uang.jpg" data-desc="Buket uang 50 ribu dipadukan bunga artificial, cocok untuk hadiah unik dan berkesan." data-price="Rp 200.000" data-link="https://wa.me/6281234567890?text=Saya+mau+pemesanan+Buket+Uang+50k+Kombinasi">Lihat Detail</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="col-md-4 mb-4">
+          <div class="card h-100">
+            <img src="https://i.pinimg.com/736x/c7/6d/d8/c76dd82bd85bb6bbdd6701d4358ab4fc.jpg" class="card-img-top product-img" alt="Buket Fresh Flower Pastel">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Buket Fresh Flower Pastel</h5>
+              <p class="card-text text-truncate">Bunga segar warna pastel yang lembut dan elegan.</p>
+              <div class="mt-auto">
+                <span class="badge badge-pill badge-success badge-price">Rp 170.000</span>
+                <button class="btn btn-outline-primary btn-sm float-right" data-toggle="modal" data-target="#productModal" data-title="Buket Fresh Flower Pastel" data-image="img/buket-bunga-fresh.jpg" data-desc="Buket bunga fresh warna pastel dengan wrapping estetik dan wangi lembut." data-price="Rp 170.000" data-link="https://wa.me/6281234567890?text=Saya+mau+pemesanan+Buket+Fresh+Flower+Pastel">Lihat Detail</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+<div class="col-md-4 mb-4">
+  <div class="card h-100">
+    <img src="https://i.pinimg.com/736x/12/94/26/129426aae5612fca7022f3770020b485.jpg" class="card-img-top product-img" alt="Buket Mawar Merah Premium">
+    <div class="card-body d-flex flex-column">
+      <h5 class="card-title">Buket Mawar Merah Premium</h5>
+      <p class="card-text text-truncate">Buket mawar merah fresh, simbol cinta dan elegansi.</p>
+      <div class="mt-auto">
+        <span class="badge badge-pill badge-success badge-price">Rp 180.000</span>
+        <button class="btn btn-outline-primary btn-sm float-right"
+          data-toggle="modal"
+          data-target="#productModal"
+          data-title="Buket Mawar Merah Premium"
+          data-image="img/buket-mawar.jpg"
+          data-desc="Buket mawar fresh premium dengan wrapping mewah untuk anniversary & special moment."
+          data-price="Rp 180.000"
+          data-link="https://wa.me/6281234567890?text=Saya+mau+pemesanan+Buket+Mawar+Merah+Premium">
+          Lihat Detail
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+       <!-- Product 5 -->
+<div class="col-md-4 mb-4">
+  <div class="card h-100">
+    <img src="https://i.pinimg.com/736x/c6/8c/49/c68c494997a30bb83b0d6b3322697c03.jpg" class="card-img-top product-img" alt="Buket Cokelat Ferrero Gold">
+    <div class="card-body d-flex flex-column">
+      <h5 class="card-title">Buket Cokelat Ferrero Gold</h5>
+      <p class="card-text text-truncate">Buket cokelat isi Ferrero Rocher premium.</p>
+      <div class="mt-auto">
+        <span class="badge badge-pill badge-success badge-price">Rp 160.000</span>
+        <button class="btn btn-outline-primary btn-sm float-right" 
+          data-toggle="modal" 
+          data-target="#productModal"
+          data-title="Buket Cokelat Ferrero Gold"
+          data-image="img/buket-coklat.jpg"
+          data-desc="Buket berisi Ferrero Rocher dikombinasikan wrapping elegan warna gold."
+          data-price="Rp 160.000"
+          data-link="https://wa.me/6281234567890?text=Saya+ingin+Buket+Cokelat+Ferrero+Gold">
+          Lihat Detail
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+       <!-- Product 6 -->
+<div class="col-md-4 mb-4">
+  <div class="card h-100">
+    <img src="https://i.pinimg.com/736x/44/7f/b9/447fb92fd3cd8ee57c7730f6113c4f8e.jpg" class="card-img-top product-img" alt="Buket Boneka Mini">
+    <div class="card-body d-flex flex-column">
+      <h5 class="card-title">Buket Boneka Mini</h5>
+      <p class="card-text text-truncate">Buket berisi boneka kecil + bunga artificial aesthetic.</p>
+      <div class="mt-auto">
+        <span class="badge badge-pill badge-success badge-price">Rp 95.000</span>
+        <button class="btn btn-outline-primary btn-sm float-right"
+          data-toggle="modal"
+          data-target="#productModal"
+          data-title="Buket Boneka Mini"
+          data-image="img/buket-boneka.jpg"
+          data-desc="Buket berisi boneka mini dan dekorasi bunga cantik, cocok untuk hadiah simple tapi manis."
+          data-price="Rp 95.000"
+          data-link="https://wa.me/6281234567890?text=Saya+mau+pemesanan+Buket+Boneka+Mini">
+          Lihat Detail
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal Detail Produk -->
+<div class="modal fade" id="productModal" tabindex="-1" role="dialog" aria-labelledby="productModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg" role="document">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="productModalLabel">Detail Produk</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Tutup">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div class="row">
+          <div class="col-md-6">
+            <img id="modalImage" src="https://i.pinimg.com/736x/00/20/70/0020708dae2207cf0277473975445062.jpg" alt="gambar produk" class="img-fluid rounded">
+        
+          </div>
+
+          <div class="col-md-6">
+            <h3 id="modalTitle">Judul Produk</h3>
+            <p id="modalDesc">Deskripsi produk akan tampil di sini.</p>
+
+            <!-- BUTTON LIHAT DETAIL DI SINI -->
+        <button class="btn btn-primary btn-detail"
+                data-toggle="modal" 
+                data-target="#productModal"
+                data-image="https://i.pinimg.com/736x/00/20/70/0020708dae2207cf0277473975445062.jpg"
+                data-title="Produk 1"
+                data-desc="Deskripsi lengkap produk 1"
+                data-price="Rp 20.000">
+            Lihat Detail
+        </button>
+    </div>
+</div>
+
+
+            <p><strong>Harga: </strong><span id="modalPrice"></span></p>
+
+            <a id="modalLink" href="#" class="btn btn-success" target="_blank" role="button">
+              Beli Sekarang
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-dismiss="modal">Tutup</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <!-- Contact / Footer -->
+  <footer class="bg-dark text-white py-4" id="contact">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-8">
+          <h5>Hubungi Kami</h5>
+          <p>Isi form sederhana atau hubungi via WhatsApp untuk pemesanan cepat.</p>
+        </div>
+        <div class="col-md-4">
+          <form id="waForm">
+            <div class="form-group">
+              <label for="name">Nama</label>
+              <input type="text" id="name" class="form-control" placeholder="Nama Anda" aria-label="Nama" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">No. Telepon / WA</label>
+              <input type="tel" id="phone" class="form-control" placeholder="08xx" aria-label="Nomor telepon" required>
+            </div>
+            <div class="form-group">
+              <label for="message">Pesan</label>
+              <textarea id="message" class="form-control" rows="3" placeholder="Saya ingin memesan buket..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Kirim ke WhatsApp</button>
+          </form>
+        </div>
+      </div>
+      <div class="text-center mt-3">&copy; <span id="year"></span> Toko Bouquet — Semua hak dilindungi.</div>
+    </div>
+  </footer>
+
+  <!-- Scripts: jQuery, Popper.js, Bootstrap JS -->
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+  <script>
+    // Update year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Fill modal with product details from data- attributes
+    $('#productModal').on('show.bs.modal', function (event) {
+      var button = $(event.relatedTarget); // Button that triggered the modal
+      var title = button.data('title');
+      var image = button.data('image');
+      var desc = button.data('desc');
+      var price = button.data('price');
+      var link = button.data('link');
+
+      var modal = $(this);
+      modal.find('#modalTitle').text(title);
+      modal.find('#modalImage').attr('src', image).attr('alt', title);
+      modal.find('#modalDesc').text(desc);
+      modal.find('#modalPrice').text(price);
+      modal.find('#modalLink').attr('href', link);
+    });
+
+    // Prevent form submission for demo
+    // Form WA
+    document.getElementById('waForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      let name = document.getElementById('name').value;
+      let phone = document.getElementById('phone').value;
+      let message = document.getElementById('message').value;
+
+      let waURL = `https://wa.me/085733178054?text=${encodeURIComponent(
+  `Halo, saya ${name}
+   No WA: ${phone}
+   Pesan: ${message}`
+    )}`;
+
+      window.open(waURL, '_blank');
+    });
+
+    //('form').forEach(function(form){
+      form.addEventListener('submit', function(e){ e.preventDefault(); alert('Form demo — tambahkan integrasi backend untuk mengirim data.'); });</script>
+
+      <!-- SCRIPT MODAL DETAIL PRODUK (LETakkan DI SINI) -->
+<script>
+  $('#productModal').on('show.bs.modal', function (event) {
+    var button = $(event.relatedTarget);
+
+    var title = button.data('title');
+    var image = button.data('image');
+    var desc = button.data('desc');
+    var price = button.data('price');
+    var link = button.data('link');
+
+    var modal = $(this);
+    modal.find('#modalTitle').text(title);
+    modal.find('#modalImage').attr('src', image).attr('alt', title);
+    modal.find('#modalDesc').text(desc);
+    modal.find('#modalPrice').text(price);
+    modal.find('#modalLink').attr('href', link);
+  });
+ </script>
+</body>
+</html>
